@@ -10,7 +10,7 @@ if game.PlaceId ~= PLACE_ID then
 end
 
 local BASE_URL =
-    "https://raw.githubusercontent.com/SEU_USUARIO/EggSpace-Hub/main/"
+    "https://raw.githubusercontent.com/hacks318/EggSpace-Hub/main/"
 
 local function LoadModule(path)
     local success, result = pcall(function()
